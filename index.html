@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inicio | Proyecto PA4</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="cabecera">
+    <a href="index.html" class="marca">Proyecto PA4</a>
+    <nav aria-label="Menú principal">
+      <ul class="menu">
+        <li><a href="index.html" class="activo">Inicio</a></li>
+        <li><a href="catalogo.html">Catálogo</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="contenedor">
+    <section class="caja">
+      <h1>Bienvenido al sitio web</h1>
+      <p>
+        Sitio multipágina desarrollado para el Proceso de Aprendizaje 4 (NRC 4597)
+        con flujo de ramas en Git/GitHub, despliegue en Netlify, plugin de jQuery
+        y maquetación con Bootstrap 5.3.
+      </p>
+      <button type="button" id="btn-info-extra" class="boton">Ver requisitos clave</button>
+    </section>
+
+    <section class="grilla-caracteristicas">
+      <article class="tarjeta-info">
+        <h3>Git y GitHub</h3>
+        <p>Trabajo con ramas secundarias unidas a main mediante merge y subidas al repositorio.</p>
+      </article>
+      <article class="tarjeta-info">
+        <h3>Netlify</h3>
+        <p>Publicación continua vinculada a la rama main con rutas en minúsculas.</p>
+      </article>
+      <article class="tarjeta-info">
+        <h3>jQuery + Plugin</h3>
+        <p>jQuery cargado antes de SweetAlert2 y activado dentro de $(document).ready().</p>
+      </article>
+    </section>
+
+    <section class="caja">
+      <h2>Demostración interactiva del plugin</h2>
+      <p>Haz clic en el botón para comprobar la ventana emergente de SweetAlert2.</p>
+      <button type="button" id="btn-alerta" class="boton">Probar plugin</button>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p>Diseño y Desarrollo Web — NRC 4597 | Proyecto PA4</p>
+  </footer>
+
+  <!-- jQuery primero, luego el plugin y al final el JS propio -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
